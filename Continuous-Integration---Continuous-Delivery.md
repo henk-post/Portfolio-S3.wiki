@@ -1,0 +1,36 @@
+Met behulp van Github Actions heb ik Continuous Integration / Continuous Delivery kunnen toepassen op mijn API van het individuele project. Hieronder staat het worfklow bestand: main.yml.
+```
+name: Build
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v2.4.1
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v1.9.0
+      with:
+        dotnet-version: 7.0.x
+
+    - name: Restore dependencies
+      run: dotnet restore
+
+    - name: Build
+      run: dotnet build --no-restore
+```
+In het workflow bestand staan de opdrachten volgens een stappenplan die worden uitgevoerd. In dit geval wordt een build gedaan van een.NET 7.0 applicatie. Vervolgens komt er te staan of de build geslaagd is (met eventuele warnings) of dat de build niet gelukt is met de daarbij horende error. 
+
+Hieronder een overzicht van de builds die zijn uitgevoerd.
+
+![image](https://github.com/henk-post/Portfolio-S3/assets/79155093/872091ef-94bc-4ada-a4d3-2f428607a7e3)
+
+## Continuous Integration / Continuous Deployment
+Het zou ook mogelijk zijn om, bij een geslaagde build, de nieuwe versie van de applicatie te deployen en publishen. Dit wordt Continuous Integration / Continuous Deployment genoemd. 

@@ -27,7 +27,7 @@ jobs:
     - name: Build
       run: dotnet build --no-restore
 ```
-In het workflow bestand staan de opdrachten volgens een stappenplan die worden uitgevoerd. In dit geval wordt een build gedaan van een.NET 7.0 applicatie. Vervolgens komt er te staan of de build geslaagd is (met eventuele warnings) of dat de build niet gelukt is met de daarbij horende error. 
+In het workflow bestand staan de opdrachten volgens een stappenplan die worden uitgevoerd. In dit geval wordt een build gedaan van een.NET 7.0 applicatie. Dit gebeurt elke keer als er iets naar de main branche wordt gepushed. Vervolgens komt er te staan of de build geslaagd is (met eventuele warnings), of dat de build niet gelukt is met de daarbij horende error. 
 
 Hieronder een overzicht van de builds die zijn uitgevoerd.
 

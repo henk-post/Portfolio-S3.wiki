@@ -1,5 +1,5 @@
 ## Continuous Integration  / Continuous Delivery
-Met behulp van Github Actions heb ik Continuous Integration / Continuous Delivery kunnen toepassen op mijn API van het individuele project. Hieronder staat het worfklow bestand: main.yml.
+Met behulp van Github Actions heb ik Continuous Integration / Continuous Delivery kunnen toepassen op de API van het individuele project. Hieronder staat het worfklow bestand: main.yml.
 ```
 name: Build
 

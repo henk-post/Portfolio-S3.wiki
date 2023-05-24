@@ -1,4 +1,3 @@
-# Front End
 De Front End heb ik met behulp van de React framework gemaakt. De gebruiker logt in met zijn Google Account. De authenticatie gaat via Google Login. De gebruiker dient ook geregistreerd te zijn bij Motohut zelf.
 
 ## Authenticatie

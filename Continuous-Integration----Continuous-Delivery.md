@@ -35,3 +35,9 @@ Hieronder een overzicht van de builds die zijn uitgevoerd.
 
 ## Continuous Integration / Continuous Deployment
 Het zou ook mogelijk zijn om, bij een geslaagde build, de nieuwe versie van de applicatie te deployen en publishen. Dit wordt Continuous Integration / Continuous Deployment genoemd. 
+
+Continuous Delivery (CD) is een uitbreiding van Continuous Integration (CI) waarbij alle code wijzigingen automatisch worden gedeployed naar een test- en/of productieomgeving na de build fase. Dit betekent dat je naast geautomatiseerd testen ook een geautomatiseerd release proces hebt en je je applicatie op elk moment kunt deployen door op een knop te drukken 
+
+Continuous Deployment gaat nog een stap verder dan Continuous Delivery. Bij Continuous Deployment worden alle code wijzigingen automatisch gedeployed naar productie zonder dat er handmatige acties nodig zijn. Dit betekent dat elke code wijziging die door de build en test fase komt automatisch wordt gedeployed naar productie
+
+Het belangrijkste verschil tussen Continuous Delivery en Continuous Deployment is dus dat bij Continuous Delivery deployments handmatig worden getriggerd, terwijl bij Continuous Deployment deployments volledig geautomatiseerd zijn.

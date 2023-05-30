@@ -15,3 +15,12 @@ Het systeem maakt gebruik van de Google Login System. Via de website kan de came
 
 ![image](https://github.com/henk-post/Portfolio-S3/assets/79155093/2d54521c-d645-4f99-a25f-264124788d4b)
 
+## User stories
+1.	Als gebruiker wil ik een op een dashboard een overzicht zien zodat ik relevante gegevens kan inzien
+2.	Als gebruiker wil ik een melding krijgen zodra de sensor/camera een beweging ziet zodat ik geattendeerd word op een mogelijke diefstal
+3.	Als gebruiker wil ik de camera die in de garage staat altijd kunnen bekijken via de website zodat ik kan zien of alles nog is zoals het hoort
+4.	Als gebruiker wil ik gebeurtenissen die in de afgelopen 3 weken zijn gebeurd ten alle tijden kunnen inzien in een overzicht zodat ik een incident later nog kan inzien
+5.	Als gebruiker wil ik de camera voor een bepaalde tijd kunnen uitzetten zodat ik van te voren kan plannen wanneer het weer aangaat
+6.	Als gebruiker wil ik de camera aan en uit kunnen zetten zodat het niet aanstaat wanneer dat niet nodig is
+
+

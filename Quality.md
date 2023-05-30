@@ -1,6 +1,6 @@
 
 ## Gebruikstesten Front End
-Om de bruikbaarheid en ervaring van gebruikers bij de front end te testen, heb ik een persoon een aantal opdrachten gegeven om uit te voeren op de website. Het betreft een persoon die eigenaar is van meerdere webshops, en daardoor ook de nodige kennis heeft op het gebied van UI en UX.
+Om de bruikbaarheid en ervaring van gebruikers bij de front end te testen, heb ik een persoon een aantal opdrachten gegeven om uit te voeren op de website. Het betreft een persoon die eigenaar is van meerdere webshops, en daardoor ook de nodige kennis heeft op het gebied van UI en UX. Uit de tests zijn een aantal aanbevelingen/verbeterpunten naar voren gekomen. Dit is voor mij handig omdat ik dan ook input krijg van iemand die als gebruiker de front-end gebruikt, en ik de functionaliteiten daarop kan afstemmen. Dat zorgt uiteindelijk voor een betere UX.
 
 ### User test 1
 **Opdracht:** Log in en speel video genaamd GH019613_compressed.mp4 af.\

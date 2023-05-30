@@ -1,3 +1,5 @@
+Motohut slaat op de 2 volgende plekken data op.
+
 ## Firebase Storage
 Alle beelden worden opgeslagen in Firebase Storage. Daarin is een zogenoemde bucket gemaakt die te benaderen is met de volgende url: [gs://motohut-security.appspot.com](https://console.firebase.google.com/project/motohut-security/storage/motohut-security.appspot.com/files)
 In de bucket staan folders. Elke gebruiker heeft een eigen folder, die te vernoemd is naar het e-mailadres van de gebruiker. Dit is gedaan omdat een email adres uniek is per gebruiker. In de folder staan de beelden van de betreffende gebruiker.

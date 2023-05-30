@@ -1,1 +1,6 @@
-#
+Mijn ouders hebben een Turkse afkomst, zelf ben ik geboren en opgegroeid in Nederland. Hierdoor heb ik wel eens te maken gehad met verschillende/botsende normen en waarden door het verschil in cultuur, vooral omdat mijn ouders zijn geboren en opgegroeid in Turkije en op een latere leeftijd naar Nederland zijn verhuisd. Wat ik persoonlijk als groot verschil merk, is dat in de Turkse cultuur familiebanden hecht en uitgebreid zijn en er een sterke nadruk op plichten en verantwoordelijkheden binnen een familie zitten. In Nederland wordt er ook waarde gehecht aan familie, maar individuele vrijheid en onafhankelijkheid worden vaak hoog gewaardeerd. Er is meer nadruk op persoonlijke keuzes en het individu kan meer onafhankelijk van de familie functioneren.
+
+Doordat ik dit verschil in cultuur zelf heb ervaren, denk ik dat ik in staat ben om meer te relativeren met iemand die een ander afkomst heeft binnen een projectgroep. Bijvoorbeeld door te begrijpen waar bepaalde opvattingen of keuzes van diegene vandaan komen. 
+
+## Rekening houden met stakeholders
+Als persoonlijke data van gebruikers met gevoelige inhoud worden opgeslagen, bijvoorbeeld medische gegevens, moeten die bestanden goed beveiligd zijn tegen ongeautoriseerde gebruik. Het zou niet ethisch verantwoord zijn om zulke bestanden niet goed te beveiligen waardoor bijvoorbeeld een medisch verslag van iemand op straat komt te liggen. Of dat de bestanden ingezien kunnen worden door bepaalde medewerkers terwijl dat ze dat helemaal niet hoeven te kunnen.  

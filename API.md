@@ -20,7 +20,7 @@ In Firebase Storage worden de beelden van gebruikers opgeslagen. Voor elke gebru
 
 ## CORS
 
-## API Calls
+## Methods
 In de API staat de volgende method:
 
 ```c#

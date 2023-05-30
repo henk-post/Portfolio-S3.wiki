@@ -2,12 +2,6 @@
 Voor het individuele project heb ik een fullstack applicatie gemaakt waarbij camerabeelden kunnen worden opgeslagen en afgespeeld. De bedoeling is dat iemand die bijvoorbeeld thuis een camera heeft hangen deze kan verbinden met de applicatie. Hiervoor is het wel noodzakelijk dat de camera toegang heeft tot het internet.
 
 
-## API
-
-
-## Database
-
-
 ## Leerdoelen
 Om de leerdoelen te kunnen aantonen heb ik gebruik gemaakt van verschillende technologieën en methodes. 
 

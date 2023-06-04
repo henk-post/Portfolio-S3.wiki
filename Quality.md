@@ -21,6 +21,44 @@ Door een bug opende de form niet, en werd geen account aangemaakt in de database
 ## React Test
 Het doel van testen in React is om ervoor te zorgen dat de code werkt zoals bedoeld en om fouten te voorkomen bij het aanbrengen van wijzigingen in de code. Door tests te schrijven voor de componenten kan ik verifiëren dat ze correct werken onder verschillende scenario’s en met verschillende invoer. 
 
+### App.js component test
+Wanneer een gebruiker niet ingelogd is hoort hij doorverwezen te worden naar de inlogpagina, wanneer hij een ander pagina probeert te openen. Om dit te testen in de App.js is de volgende test geschreven.
+```javascript
+import React from 'react';
+import { render, waitFor } from '@testing-library/react';
+import { BrowserRouter } from 'react-router-dom';
+import App from './App';
+import { auth } from './firebase';
+
+jest.mock('./firebase', () => ({
+  auth: {
+    onAuthStateChanged: jest.fn(),
+  },
+}));
+
+describe('App', () => {
+  it('verwijzen naar inlogpagina als gebruiker niet ingelogd is', async () => {
+    window.history.pushState({}, '', '/home');
+
+    auth.onAuthStateChanged.mockImplementation((callback) => {
+      callback(null);
+      return jest.fn();
+    });
+
+    render(
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
+    );
+
+    await waitFor(() => expect(window.location.pathname).toBe('/'));
+  });
+});
+
+```
+Deze test simuleert een situatie waarbij iemand die niet ingelogd is de Home pagina probeert te openen. Vervolgens bekijkt de test of de gebruiker verwezen wordt naar de inlogpagina.
+
+### VideoStream component test
 In het individuele project heb ik een component genaamd VideoStream.js. De component zorgt ervoor dat de gegevens van een video weergeven worden en dat de video afgespeeld en gedownload kan worden. Om zeker te weten dat de elementen juist weergegeven worden heb ik de volgende test geschreven:
 ```javascript
 import React from 'react';

@@ -18,7 +18,53 @@ Om de bruikbaarheid en ervaring van gebruikers bij de front end te testen, heb i
 **Opmerkingen:**\
 Door een bug opende de form niet, en werd geen account aangemaakt in de database. Hierdoor kan de gebruiker niet inloggen. Knop om te registeren was wel gevonden.
 
+## React Test
+Het doel van testen in React is om ervoor te zorgen dat de code werkt zoals bedoeld en om fouten te voorkomen bij het aanbrengen van wijzigingen in de code. Door tests te schrijven voor de componenten kan ik verifiëren dat ze correct werken onder verschillende scenario’s en met verschillende invoer. 
 
+In het individuele project heb ik een component genaamd VideoStream.js. De component zorgt ervoor dat de gegevens van een video weergeven worden en dat de video afgespeeld en gedownload kan worden. Om zeker te weten dat de elementen juist weergegeven worden heb ik de volgende test geschreven:
+```javascript
+import React from 'react';
+import { render, screen } from '@testing-library/react';
+import { MemoryRouter } from 'react-router-dom';
+import VideoStream from './VideoStream';
+import filesize from 'filesize';
+
+describe('VideoStream', () => {
+  const video = {
+    name: 'Test Video',
+    size: 1024,
+    downloadUrl: 'https://example.com/test.mp4',
+  };
+
+  beforeEach(() => {
+    render(
+      <MemoryRouter initialEntries={[{ pathname: '/video/1', state: { video } }]}>
+        <VideoStream />
+      </MemoryRouter>
+    );
+  });
+
+  it('juiste naam en bestandgrootte', () => {
+    expect(screen.getByText(video.name)).toBeInTheDocument();
+    expect(screen.getByText(`Size: ${filesize(video.size)}`)).toBeInTheDocument();
+  });
+
+  it('videospeler gebruikt juiste afspeel-Url', () => {
+    expect(screen.getByTestId('video-player-source').src).toBe(video.downloadUrl);
+  });
+
+  it('downloadbutton met juiste downloadbutton, en bestandnaam', () => {
+    const downloadButton = screen.getByText('Download').closest('a');
+    expect(downloadButton.href).toBe(video.downloadUrl);
+    expect(downloadButton.download).toBe(video.name);
+  });
+});
+```
+
+De bovenstaande test bestaat uit 3 onderdelen:
+1. Op de pagina worden de juiste bestandnaam en bestandgrootte weergeven
+2. Videospeler gebruikt de juiste url
+3. Downloadbutton op de pagina is er en gebruikt de juiste url en bestandnaam
 
 ## Unit testen
 

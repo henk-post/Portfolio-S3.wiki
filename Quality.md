@@ -104,7 +104,48 @@ De bovenstaande test bestaat uit 3 onderdelen:
 2. Videospeler gebruikt de juiste url
 3. Downloadbutton op de pagina is er en gebruikt de juiste url en bestandnaam
 
-## Unit testen
+## Back End Testen
+
+### Integratietesten
+Voor de API heb ik integratietesten gemaakt. Dit zijn testen om te kijken of verschillende componenten als een geheel goed werken. Hieronder staan twee test methods. De test framework die ik heb gebruikt is nUnit.
+
+```c#
+[Test]
+        public async Task GetVideoFilesAsync_ValidInput_ReturnsListOfVideoFileInfo()
+        {
+            // Arrange
+            string email = "test@example.com";
+
+            // Act
+            List<VideoFileInfo> result = await _mockFirebaseStorageService.GetVideoFilesAsync(email);
+
+            // Assert
+            Assert.IsInstanceOf<List<VideoFileInfo>>(result);
+            Assert.AreEqual(2, result.Count);
+            Assert.AreEqual("video1.mp4", result[0].Name);
+            Assert.AreEqual(12345, result[0].Size);
+            Assert.AreEqual("https://downloadlink.com/video1.mp4", result[0].DownloadUrl);
+            Assert.AreEqual("video2.mp4", result[1].Name);
+            Assert.AreEqual(67890, result[1].Size);
+            Assert.AreEqual("https://downloadlink.com/video2.mp4", result[1].DownloadUrl);
+        }
+
+        [Test]
+        public async Task GetVideoFilesAsync_ValidInput_ReturnsEmptyList()
+        {
+            // Arrange
+            string email = "test123@example.com";
+
+            // Act
+            List<VideoFileInfo> result = await _mockFirebaseStorageService.GetVideoFilesAsync(email);
+
+            // Assert
+            Assert.IsInstanceOf<List<VideoFileInfo>>(result);
+            Assert.AreEqual(0, result.Count);
+        }
+```
+
+Er wordt getest of de method GetVideoFilesAsync onder verschillende omstandigheden de juiste resultaten geeft. Hiervoor is ook een dummy versie van de FirebaseStorageService gemaakt ter vervanging van de live database. 
 
 
 

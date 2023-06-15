@@ -58,3 +58,14 @@ Door de volgende stukje code toe te voegen aan het workflow bestand, wordt bij e
 
 ```
 CodeQL is een code-analyse-engine ontwikkeld door GitHub om beveiligingscontroles te automatiseren. CodeQL analyseert de code door deze om te zetten in een doorzoekbaar formaat en vervolgens te zoeken naar kwetsbare patronen erin, zoals het verzenden van ongezuiverde gebruikersgegevens naar een database-aanroep. In dit geval wordt CodeQL gebruikt om te zoeken naar beveiligingskwetsbaarheden en coderingsfouten. Als CodeQL een potentieel probleem in de code vindt, zal GitHub een waarschuwing weergeven in de repository. Nadat de code die de waarschuwing heeft geactiveerd is gerepareerd, sluit GitHub de waarschuwing.
+
+## CI/CD Front End
+Bij de front end heb ik CI/CD toegepast op de volgende manier:
+1. Er wordt een push gedaan naar de main branche
+2. De Vercel app implementeert automatisch de nieuwste versie van de main branche 
+3. Op de Vercel website is de nieuwste versie live
+
+Het enige wat ik hiervoor moest doen is de repository koppelen aan het Vercel project.
+
+## CI/CD Back End
+Om deployment bij de Back End te implementeren heb ik bij Google Cloud een Cloud Run service aangemaakt. Deze heb ik gekoppeld aan de repository van de API. Telkens wanneer er een push naar de main branche plaatsvindt, genereert de Cloud Engine automatisch een artifact. Een artifact is een gecompileerd pakket van de broncode en afhankelijkheden van je API. Vanuit het artifact wordt een container gemaakt. Een container is een lichtgewicht en geïsoleerde omgeving waarin de applicatie wordt uitgevoerd, inclusief alle benodigde afhankelijkheden. Het containerimage wordt vervolgens gedeployed naar de Cloud Run Service, waardoor de API nu op de laatste versie draait.

@@ -69,3 +69,10 @@ Het enige wat ik hiervoor moest doen is de repository koppelen aan het Vercel pr
 
 ## CI/CD Back End
 Om deployment bij de Back End te implementeren heb ik bij Google Cloud een Cloud Run service aangemaakt. Deze heb ik gekoppeld aan de repository van de API. Telkens wanneer er een push naar de main branche plaatsvindt, genereert de Cloud Engine automatisch een artifact. Een artifact is een gecompileerd pakket van de broncode en afhankelijkheden van je API. Vanuit het artifact wordt een container gemaakt. Een container is een lichtgewicht en geïsoleerde omgeving waarin de applicatie wordt uitgevoerd, inclusief alle benodigde afhankelijkheden. Het containerimage wordt vervolgens gedeployed naar de Cloud Run Service, waardoor de API nu op de laatste versie draait.
+
+Ook worden de integratietesten voor de API uitgevoerd, elke keer als een push wordt gedaan naar de main branche. 
+Dat is geregeld met onderstaand stukje van het workflow bestand:
+```
+    - name: Test
+      run: dotnet test Motohut_Integratrietesten/ --no-build --verbosity normal
+```

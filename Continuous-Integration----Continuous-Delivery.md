@@ -65,6 +65,8 @@ Bij de front end heb ik CI/CD toegepast op de volgende manier:
 2. De Vercel app implementeert automatisch de nieuwste versie van de main branche 
 3. Op de Vercel website is de nieuwste versie live
 
+Link naar de site: [https://motohutsecurityfe.vercel.app/](https://motohutsecurityfe.vercel.app/)
+
 Het enige wat ik hiervoor moest doen is de repository koppelen aan het Vercel project.
 
 ## CI/CD Back End
@@ -76,3 +78,8 @@ Dat is geregeld met onderstaand stukje van het workflow bestand:
     - name: Test
       run: dotnet test Motohut_Integratrietesten/ --no-build --verbosity normal
 ```
+
+In onderstaand afbeelding zijn de instelling voor de continuous deployment in Cloud Run te zien. 
+![image](https://github.com/henk-post/Portfolio-S3/assets/79155093/a6ff5451-fa33-4aec-84fb-291b8060043a)
+
+Link naar de API: [https://motohut-securityapidelaatste-7fukt22tya-nw.a.run.app](https://motohut-securityapidelaatste-7fukt22tya-nw.a.run.app)

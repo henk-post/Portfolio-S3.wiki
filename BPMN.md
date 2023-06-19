@@ -1,3 +1,5 @@
-##BPMN
-Om 
+## BPMN
+Om overzichtelijk te krijgen hoe het proces verloopt, en welke rol de software speelt wordt een Business Process Model and Notation gemaakt. 
+Hieronder staat een voorbeeld van een BPMN van een kredietaanvraagproces van een bank.
 ![bpmn-example](https://github.com/henk-post/Portfolio-S3/assets/79155093/a9b61f4f-d6f0-4378-9c1a-7366686028ed)
+In de BPMN van de bank zie je dat het begint bij een krediet aanvraag die een klant doet bij de bank. Vervolgens zie je welke stappen worden doorlopen in het proces, en welke afdelingen bij de bank daar verantwoordelijk voor zijn. Zo is duidelijk op welke punten en door wie besloten wordt of de aanvraag goedgekeurd of afgekeurd wordt. Omdat duidelijk is welke afdeling waar verantwoordelijk voor is zal de communicatie ook beter verlopen en kan er efficiënt gewerkt worden.
